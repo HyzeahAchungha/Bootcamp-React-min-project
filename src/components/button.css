@@ -1,0 +1,14 @@
+@import "tailwindcss";
+.hero{
+   background-color: #155cd6;
+   display: flex;
+}
+.secFirst{
+    color: #ffffff;
+    font-size: larger;
+    font-weight: 600;
+}
+.secSecond{
+ 
+
+}
