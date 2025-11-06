@@ -1,5 +1,6 @@
 import React from "react";
 import HealixLanding from "./components/Landing";
+
 // import { Route,Routes } from "react-router";
 // import Home from "./components/Home";
 // import About from "./components/About";
@@ -14,6 +15,7 @@ export default function App() {
     
     <div>
       <HealixLanding/>
+     
     
       {/* <Navbar />
       <Routes>
